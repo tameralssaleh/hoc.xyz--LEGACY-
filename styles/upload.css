@@ -1,0 +1,131 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    padding: 0;
+    width: 100%;
+    background: none; /* Overrides gradient bg */
+    background-color: rgb(37, 42, 82);
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1, h2, span, label {
+    font-family: Arial;
+    color: white;
+    font-weight: bold;
+}
+
+label {
+    font-size: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(26, 31, 65);
+    border-radius: 15px;
+    gap: 5px;
+    padding: 25px;
+    margin-top: 6%;
+}
+
+i {
+    color: white;
+    font-size: 76px;
+}
+
+.dragover {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 400px;
+    border: 2px dashed white;
+    border-radius: 10px;
+    padding: 20px;
+    gap: 10px;
+}
+.dragover h2 {
+    margin: 0;
+}
+.dragover button {
+    border-radius: 5px;
+    width: 120px;
+    height: 40px;
+    font-size: 16px;
+}
+
+input, textarea {
+    background-color: rgb(39, 46, 90);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 16px;
+    font-family: Arial;
+    margin-bottom: 10px;
+}
+
+input {
+    width: 400px;
+}
+
+textarea {
+    width: 400px;
+    height: 100px;
+    padding: 20px;
+}
+
+.terms-notice {
+    font-size: 12px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    html, body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden; /* Prevent horizontal scrolling issues */
+    }
+
+    textarea, .dragover, input {
+        width: 300px
+    }
+
+    .dragover h2 {
+        font-size: 18px;
+    }
+
+    .dragover i {
+        font-size: 32px;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 950px) {
+    html, body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden; /* Prevent horizontal scrolling issues */
+    }
+}
+
+@media (min-width: 951px) {
+    html, body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden; /* Prevent horizontal scrolling issues */
+    }
+}

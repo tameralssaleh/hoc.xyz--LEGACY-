@@ -1,0 +1,113 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+nav {
+    width: 100%;
+}
+
+.menu-list {
+    list-style-type: none;
+	background-color: rgb(6, 1, 36);
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    flex-wrap: wrap; /* Allow wrapping */
+    box-sizing: border-box;
+    height: auto; /* Adjust height to accommodate wrapped content */
+}
+
+/* body.home .menu-list {
+    background-color: transparent;
+} */
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    padding: 0 10px; /* Add some padding for better spacing */
+    box-sizing: border-box;
+}
+
+.banner {
+    height: 50px;
+    width: 100px;
+    margin-top: 4px;
+    padding-left: 10px;
+}
+
+.menu-link {
+    color: rgb(175, 174, 174);
+    font-size: 15px;
+    position: relative;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    padding: 20px; 
+    font-family: Arial;
+    font-weight: bold;
+}
+
+.menu-link:hover {
+    color: rgb(0, 204, 136);
+}
+
+.menu-link::after {
+    content: "";
+    border-radius: 2px;
+    height: 4px;
+    width: 0%;
+    background: rgb(0, 204, 136);
+    display: block;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    opacity: 0;
+    transition: all 0.3s;
+    pointer-events: none;
+}
+
+.menu-link:hover::after {
+    opacity: 1;
+    width: 100%;
+}
+
+.menu-link.active {
+    color: rgb(0, 204, 136);
+}
+.menu-link.active::after {
+    opacity: 1;
+}
+
+
+/* Ensure content does not overlap the navbar */
+main {
+    padding-top: 20px; /* Further increase padding to ensure content is pushed down */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .menu-link {
+        padding: 10px;
+        font-size: 14px; /* Adjust font size for smaller screens */
+    }
+
+    /* Adjust the height of the menu-list when wrapping */
+    .menu-list {
+        padding: 0;
+        height: auto; /* Ensure the height adjusts based on content */
+    }
+
+    main {
+        padding-top: 20px; /* Further increase padding for smaller screens */
+    }
+
+}
+

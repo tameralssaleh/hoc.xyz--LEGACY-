@@ -1,0 +1,19 @@
+RewriteEngine On
+
+RewriteRule ^home$ /index.php [L]
+RewriteRule ^forums$ /forums.html [L]
+RewriteRule ^login$ /login.html [L]
+RewriteRule ^signup$ /create-account.html [L]
+RewriteRule ^dashboard$ /dashboard.php [L]
+RewriteRule ^settings$ /settings.php [L]
+RewriteRule ^projects$ /projects.html [L]
+RewriteRule ^uploaded-files$ /files.php [L]
+RewriteRule ^page-not-found$ /404.shtml [L]
+RewriteRule ^terms-of-service$ /terms.html [L]
+RewriteRule ^upload-file$ /upload.php [L]
+RewriteRule ^forum$ /forum.php [L]
+RewriteRule ^upload-forum$ /upload-forum.php [L]
+RewriteRule ^developers$ /people.php [L]
+
+# Rewrite URLs like /username to view-profile.php
+RewriteRule ^([a-zA-Z0-9_-]+)$ view-profile.php?display_name=$1 [L,QSA]

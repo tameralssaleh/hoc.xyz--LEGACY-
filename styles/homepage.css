@@ -1,0 +1,195 @@
+.menu-list {
+    background-color: rgb(6, 1, 36);
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    font-size: 76px;
+    color: white;
+    margin: 1%;
+}
+
+h2 {
+    font-size: 32px;
+    color: white;
+}
+
+.acc-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    margin: 1%;
+    background-color: rgb(46, 37, 90);
+    border-radius: 15px;
+}
+
+.acc-card .text {
+    width: 50%;
+}
+
+@property --angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+
+.acc-card::after, .acc-card::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: conic-gradient(from var(--angle), rgb(0, 204, 136), rgb(0, 204, 204), rgb(0, 65, 204), rgb(0, 204, 136));
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+    padding: 0.5%;
+    border-radius: 15px;
+    animation: 3s spin linear infinite;
+}
+
+@keyframes spin {
+    from {
+        --angle: 0deg;
+    }
+    to {
+        --angle: 360deg;
+    }
+}
+
+.acc-card::before {
+    filter: blur(1.5em);
+    opacity: 0.5;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+button {
+    width: 200px;
+    height: 60px;
+    font-size: 22px;
+}
+
+.stats {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 300px;
+}
+
+.stats strong {
+    font-family: Arial;
+    font-weight: bold;
+    color: rgb(0, 204, 136);
+}
+
+@media (max-width: 600px) {
+    html, body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden; /* Prevent horizontal scrolling issues */
+    }
+    h1 {
+        font-size: 64px;
+        color: white;
+        margin: 1%;
+    }
+    
+    h2 {
+        font-size: 32px;
+        width: 80%;
+        text-align: center;
+        color: white;
+    }
+
+    .acc-card {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        width: 80%;
+        margin: 4%;
+        background-color: rgb(46, 37, 90);
+        border-radius: 15px;
+    }
+
+    .stats {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 80px;
+    }
+
+    .stats h2 {
+        font-size: 18px;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 950px) {
+    html, body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden; /* Prevent horizontal scrolling issues */
+    }
+    h1 {
+        font-size: 76px;
+        color: white;
+        margin: 1%;
+    }
+    
+    h2 {
+        font-size: 32px;
+        width: 80%;
+        text-align: center;
+        color: white;
+    }
+
+    .acc-card {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        width: 80%;
+        margin: 4%;
+        background-color: rgb(46, 37, 90);
+        border-radius: 15px;
+    }
+
+    .stats {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 120px;
+    }
+
+    .stats h2 {
+        font-size: 24px;
+    }
+}
+
+/* Not needed, this is for reference purposes.
+@media (min-width: 951px) {
+
+}
+/*

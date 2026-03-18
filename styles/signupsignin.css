@@ -1,0 +1,164 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    padding: 0;
+    width: 100%;
+    background: none;
+    background-color: rgb(20, 21, 46);
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    font-size: 76px;
+    color: white;
+    margin: 1%;
+}
+
+h2 {
+    font-size: 32px;
+    color: white;
+    font-family: monospace;
+    margin-bottom: 10%;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(46, 47, 75);
+    padding: 1%;
+    border-radius: 25px;
+    position: absolute;
+    top: 50%; 
+    left: 50%; 
+    transform: translate(-50%, -50%);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.inputs {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+}
+
+i {
+    color: white;
+}
+
+input {
+    width: 375px;
+    font-size: 18px;
+    padding: 2%;
+    border: 2px solid rgba(203, 170, 255, 0.3);
+    background-color: transparent;
+    border-radius: 10px;
+    font-family: monospace;
+    font-weight: bold;
+    color: white;
+}
+
+.check-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+input[type="checkbox"] {
+    width: inherit;
+}
+
+label {
+    color: white;
+    font-size: 16px;
+}
+
+.text {
+    font-size: 16px;
+    margin: 0;
+}
+
+button {
+    width: 150px;
+    height: 50px;
+    font-size: 28px;
+}
+
+button:hover {
+    background-color: rgb(0, 204, 136);
+    color: white;
+}
+
+/* Reset/Forgot password */
+
+.resetpassh1 {
+    font-size: 48px;
+    color: white;
+    margin: 1%;
+}
+
+.reset-pass .wrapper, .forgot-pass .wrapper {
+    gap: 20px;
+}
+
+.reset-pass button {
+    width: 220px;
+    height: 70px;
+    font-size: 24px;
+}
+
+.forgot-pass button {
+    width: 160px;
+    height: 50px;
+    font-size: 24px;
+}
+
+.forgotpassh1 {
+    font-size: 48px;
+    color: white;
+    margin: 1%;
+}
+
+@media (max-width: 600px) {
+    .wrapper {
+        padding: 2%;
+        margin: 0;
+    }
+
+    input {
+        font-size: 12px;
+        width: 200px;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 950px) {
+    .wrapper {
+        padding: 10%;
+        margin: 0;
+    }
+
+    input {
+        font-size: 18px;
+        width: 300px;
+    }
+}
+

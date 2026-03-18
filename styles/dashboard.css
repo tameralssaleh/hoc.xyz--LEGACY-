@@ -1,0 +1,310 @@
+body {
+    background: none; /* Override gradient background */
+    background-color: rgb(20, 21, 46);
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+}
+
+main {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+h2, .text {
+    font-family: Arial;
+    font-weight: bold;
+    color: white;
+}
+
+.side-bar {
+    background-color: rgb(11, 12, 31);
+    height: 100vh;
+    width: 10vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: space-between;
+}
+
+.profile {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.profile-photo {
+    width: 128px;
+    height: 128px;
+    border-radius: 50%;
+    border: 2px solid rgb(0, 204, 136);
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch; 
+    width: 90%; 
+}
+
+.menu-item {
+    display: flex;
+    flex-direction: row; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 10px 15px; 
+    width: 100%; 
+    box-sizing: border-box; 
+}
+
+.menu-item a {
+    text-decoration: none; 
+    font-family: Arial;
+    font-weight: bold;
+    font-size: 16px; 
+    flex-grow: 1; 
+}
+
+i, a {
+    font-size: 18px; 
+    color: white 
+}
+
+.dash {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 90vw;
+}
+
+.header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 70vw;
+}
+
+.welcome {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    width: 100%;
+}
+
+.search {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 2%;
+    position: relative;
+}
+
+.search-bar {
+    position: relative;
+}
+
+.search input {
+    font-family: Arial;
+    font-size: 18px;
+    padding: 0.5%;
+    border: 0;
+    background-color: transparent;
+    color: rgb(255, 255, 255);
+    border-bottom: 2px solid rgb(106, 113, 180);
+}
+
+.search-menu {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(33, 35, 48);
+    width: 200px;
+    gap: 5px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    width: 240px;
+    height: 200px;
+    border-radius: 5px;
+    position: absolute; /* Positions the menu absolutely */
+    top: 150%; /* Places it directly below the search input */
+    left: 30%; /* Aligns it with the left edge of the parent container */
+}
+
+.search-item {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 10%;
+    padding-left: 10%;
+    width: 180px;
+    background-color: rgb(39, 41, 65);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: border 0.3s;
+}
+
+.search-item:hover {
+    border: 1px solid rgb(0, 204, 136);
+}
+
+.search-item .text, .search-item i {
+    font-size: 12px;
+}
+
+.upper, .lower {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+}
+
+.recent-activity, .action, .profile-metrics {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+    width: 45%;
+    padding: 2%;
+    height: 350px;
+    background-color: rgb(36, 36, 59);
+    border-radius: 15px;
+}
+
+.profile-metrics {
+    flex-direction: column;
+    justify-content: center;
+    height: 250px;
+    margin-top: 30px;
+    width: 100%;
+}
+
+.metrics {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    gap: 5px;
+}
+
+.metric {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 143px;
+    gap: 10px;
+}
+
+.metric .text {
+    font-size: 16px;
+}
+
+
+
+.rec-act-cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 20px;
+}
+
+.rec-act-cards .link-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    gap: 10px;
+    width: 194px;
+}
+
+.link-card .top {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 50%;
+    gap: 10px;
+}
+
+.link-card {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1%;
+    padding-left: 5%;
+    width: 50%;
+    background-color: rgb(26, 26, 51);
+    border: 2px solid rgb(26, 26, 51);
+    border-radius: 15px;
+    cursor: pointer;
+    transition: border 0.3s;
+}
+
+.link-card .text {
+    width: 120px;
+    white-space: nowrap; 
+    overflow: hidden; 
+    text-overflow: ellipsis; 
+}
+
+.link-card .card-text {
+    width: 240px;
+}
+
+.link-card .text {
+    color: rgb(0, 204, 136);
+}
+
+.link-card i {
+    font-size: 48px;
+    color: rgb(62, 64, 102);
+}
+
+.value {
+    font-family: monospace;
+    font-weight: bold;
+    font-size: 24px;
+    color: rgb(0, 204, 136);
+}
+
+.rec-act-cards .link-card i {
+    font-size: 32px;
+}
+
+.link-card:hover {
+    border: 2px solid rgb(0, 204, 136);
+}
+
+.text-date {
+    color: white;
+    font-size: 14px;
+    font-family: Arial;
+}
+
+.rec-act-cards .text {
+    font-size: 16px;
+}
+

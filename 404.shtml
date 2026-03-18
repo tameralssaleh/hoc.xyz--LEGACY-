@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 Page Not Found</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/homepage.css">
+    <script src="https://kit.fontawesome.com/e61b3de06c.js" crossorigin="anonymous"></script>
+</head>
+<body class="error404">
+    <h1>Uh oh..</h1>
+    <h2>Looks like this page has been moved, or no longer exists.</h2>
+    <!-- <p class="text">Search for people, files, projects, forums, and more!</p>
+    <div class="search-bar">
+        <input type="search" placeholder="Search..." id="search404">
+        <i class="fa-solid fa-magnifying-glass"></i>
+    </div> -->
+    <p class="text">If you believe this is a mistake, contact us, and we will try to help.</p>
+    <a href="https://www.houseofcode.xyz/">Take me home!</a>
+</body>
+</html>

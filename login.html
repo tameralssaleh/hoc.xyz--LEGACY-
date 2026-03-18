@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Login</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="styles/menubar.css">
+        <link rel="stylesheet" href="styles/styles.css">
+        <link rel="stylesheet" href="styles/signupsignin.css">
+        <link rel="shortcut icon" type="x-icon" href="images/logo.png">
+        <script src="https://kit.fontawesome.com/e61b3de06c.js" crossorigin="anonymous"></script>
+    </head>
+    <body class="loginpage">
+        <main>
+            <div class="wrapper">
+                <h2 class="wrapper-text">Login</h2>
+                <form action="php/login_handler.php" method="post">
+                    <div class="inputs">
+                        <i class="fa-solid fa-envelope" style="font-size: 24px;"></i>
+                        <input type="email" name="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="inputs">
+                        <i class="fa-solid fa-key" style="font-size: 24px;"></i>
+                        <input type="password" name="password" placeholder="Password" class="passwords" required>
+                    </div>
+                    <div class="check-box">
+                        <input type="checkbox" id="showPasswordCheckbox">
+                        <label for="showPasswordCheckbox">Show Password</label>
+                    </div>
+                    <button type="submit">Login</button>
+                    <a href="forgot-password.html">Forgot Password?</a>
+                    <p class="text">Don't have an account? Register one <a href="./create-account.html">here</a>.</p>
+                </form>
+            </div>
+            <div class="outer-modal" id="modal">
+                <div class="modal">
+                    <p class="text" id="text"></p>
+                    <button id="closeModalBtn">Close</button>
+                </div>
+            </div>
+        </main>
+    </body>
+<script src="scripts/codes.js"></script>
+<script src="scripts/show_password.js"></script>
+</html>
